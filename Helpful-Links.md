@@ -17,4 +17,4 @@ Manuals
 Miscellaneous
 * [First Robotics Help](http://first.wpi.edu/FRC/index.html)
 * [Chief Delphi](https://www.chiefdelphi.com/) - question forum
-* [TalonSRX Store Page](http://www.ctr-electronics.com/talon-srx.html
+* [TalonSRX Store Page](http://www.ctr-electronics.com/talon-srx.html)
