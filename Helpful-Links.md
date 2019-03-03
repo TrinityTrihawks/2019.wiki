@@ -1,4 +1,4 @@
-Welcome to the Info wiki!
+This page lists sites and pages that have useful information for robotics programming.
 
 General Documentation
 * [2019 FRC Screensteps](https://wpilib.screenstepslive.com/s/4485)
