@@ -14,6 +14,9 @@ Manuals
 * [Talon Tach Manual](https://www.ctr-electronics.com/downloads/pdf/Talon%20Tach%20User's%20Guide.pdf)
 * [CANifier Manual](https://www.ctr-electronics.com/downloads/pdf/CANifier%20User's%20Guide.pdf)
 
+Release Pages
+* [CTRE Phoenix Release Page](https://github.com/CrossTheRoadElec/Phoenix-Releases)
+
 Miscellaneous
 * [First Robotics Help](http://first.wpi.edu/FRC/index.html)
 * [Chief Delphi](https://www.chiefdelphi.com/) - question forum
