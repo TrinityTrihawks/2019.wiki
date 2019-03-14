@@ -6,7 +6,7 @@ General Documentation
 * [Phoenix Documentation](https://phoenix-documentation.readthedocs.io/en/latest/index.html#)
 
 APIs
-* [WPILib API](http://first.wpi.edu/FRC/roborio/release/docs/java/index.htmlWI) - coding cheat sheet
+* [WPILib API](http://first.wpi.edu/FRC/roborio/release/docs/java/)
 * [CTRE API](http://www.ctr-electronics.com/downloads/api/java/html/index.html)
 
 Manuals
