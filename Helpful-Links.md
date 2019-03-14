@@ -16,7 +16,7 @@ Manuals
 
 Release Pages
 * [CTRE Phoenix Release Page](https://github.com/CrossTheRoadElec/Phoenix-Releases)
-* [https://github.com/wpilibsuite/allwpilib/releases](Wpilib Releases)
+* [Wpilib Releases](https://github.com/wpilibsuite/allwpilib/releases)
 
 Miscellaneous
 * [First Robotics Help](http://first.wpi.edu/FRC/index.html)
