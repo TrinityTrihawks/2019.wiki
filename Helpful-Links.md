@@ -20,6 +20,7 @@ Release Pages
 * [Wpilib Releases](https://github.com/wpilibsuite/allwpilib/releases)
 
 Miscellaneous
+* [Synthesis 3D Simulation](http://synthesis.autodesk.com/overview.html)
 * [First Robotics Help](http://first.wpi.edu/FRC/index.html)
 * [Chief Delphi](https://www.chiefdelphi.com/) - question forum
 * [TalonSRX Store Page](http://www.ctr-electronics.com/talon-srx.html)
