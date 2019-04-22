@@ -25,4 +25,4 @@ Miscellaneous
 * [Chief Delphi](https://www.chiefdelphi.com/) - question forum
 * [TalonSRX Store Page](http://www.ctr-electronics.com/talon-srx.html)
 * [Wesley's Blog](http://blog.wesleyac.com/)
-* [Team 358's notes on Control System](http://team358.org/files/programming/ControlSystem2015-2019/)
+* [Team 358's notes on mechanical/electrical](http://www.team358.org/files/)
