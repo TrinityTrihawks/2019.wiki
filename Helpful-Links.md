@@ -19,6 +19,9 @@ Release Pages
 * [CTRE Phoenix Release Page](https://github.com/CrossTheRoadElec/Phoenix-Releases)
 * [Wpilib Releases](https://github.com/wpilibsuite/allwpilib/releases)
 
+Autonomous
+* [Gear Head's Motion Magic Worksheet](https://tinyurl.com/GCGH-MM-WS)
+
 Miscellaneous
 * [Synthesis 3D Simulation](http://synthesis.autodesk.com/overview.html)
 * [First Robotics Help](http://first.wpi.edu/FRC/index.html)
